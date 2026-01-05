@@ -1,24 +1,30 @@
+document.addEventListener("DOMContentLoaded", function() {
+    
+    const nameInput = document.querySelector('input[placeholder="Enter your full name..."]');
 
-    const slides = document.querySelector('.slides');
-    const totalSlides = document.querySelectorAll('.slide').length;
-    let index = 0;
-
-    document.querySelector('.next').addEventListener('click', () => {
-        index++;
-        if(index >= totalSlides) index = 0;
-        slides.style.transform = `translateX(-${index * 20}%)`;
-    });
-
-    document.querySelector('.prev').addEventListener('click', () => {
-        index--;
-        if(index < 0) index = totalSlides - 1;
-        slides.style.transform = `translateX(-${index * 20}%)`;
-    });
+    if (nameInput) {
+        nameInput.addEventListener('keypress', function(e) {
+            // Agar dabayi gayi key 0 se 9 ke beech koi number hai
+            if (e.key >= '0' && e.key <= '9') {
+                e.preventDefault(); // Us number ko type hone se rok do
+            }
+        });
+    }
+});
 
 
-function scrollToMarine() {
-    document.getElementById("marineSection").scrollIntoView({
-        behavior: "smooth"
-    });
-}
-
+document.addEventListener("DOMContentLoaded", function() {
+    
+    // Sirf Booking Name wale box ko pakra hai
+    const bName = document.getElementById('bookingName');
+    
+    if (bName) {
+        bName.addEventListener('keypress', function(e) {
+            // Agar key 0 se 9 ke beech hai to type mat hone do
+            if (e.key >= '0' && e.key <= '9') {
+                e.preventDefault();
+            }
+        });
+    }
+    
+});

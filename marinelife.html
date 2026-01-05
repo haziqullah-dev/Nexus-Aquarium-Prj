@@ -7,40 +7,40 @@
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-        <div class="navbar1">
+        <<div class="navbar1">
    
-    <nav>
+    <nav>    
    
       
         <ul>
 
             <li><a href="index.html">Nexus Aquarium</a></li>
             <li><a href="index.html">Home</a></li>
-            <li><a href="">Gallery</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
             <li class="dropdown">
                 <a href="marinelife.html" class="dropbtn">Marine Life</a>
                 <ul class="dropdown-content">
-                    <li><a href="marinelife.html#fish">Ocean Fishes</a></li>
-                    <li><a href="marinelife.html#mammals">Marine Mammals</a></li>
-                    <li><a href="marinelife.html#reptiles">Reptiles</a></li>
-                    <li><a href="marinelife.html#corals">SHARKS</a></li>
+                    <li><a href="oceanfishes.html">Ocean Fishes</a></li>
+                    <li><a href="mammals.html">Marine Mammals</a></li>
+                    <li><a href="reptiles.html">Reptiles</a></li>
+                    <li><a href="sharks.html">SHARKS</a></li>
                 </ul>
             </li>
-            <li><a href="">Booking</a></li>
-            <li><a href="">Feedback</a></li>
-            <li><a href="">Contact Us</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
             
 
 
 
 
         </ul>
-    
-
-
     </nav>
 
-</div>
+
+    
+
+</div> 
 
   <div class="slider">
         <div class="slides">
@@ -54,7 +54,7 @@
                
 
 
-       <a href="javascript:void(0)" class="slide-btn2" onclick="scrollToMarine()">See More</a>
+       
 
 
     </div>
@@ -85,56 +85,72 @@
 
 
 <div class="marine-container">
-
-    <div class="gallery-container">
-        <div class="card main-card">
-            <img src="assets/images/blue-marlin-closeup_3x2.avif" alt="Blue Marlin">
-            <div class="main-card-content">
-                <h2> <a href="bluemarlin.html" class="a">Blue Marlin</a></h2>
-            </div>
+    <div class="gallery-wrapper">
+        
+        <div class="category-filter">
+            <a href="marinelife.html" class="filter-btn active">All Creatures</a>
+            <a href="oceanfishes.html" class="filter-btn">Ocean Fishes</a>
+            <a href="mammals.html" class="filter-btn">Marine Mammals</a>
+            <a href="reptiles.html" class="filter-btn">Reptiles</a>
+            <a href="sharks.html" class="filter-btn">Sharks</a>
         </div>
 
-        <div class="card info-card">
-            <div class="image-box">
-                <img src="assets/images/bull-shark-swimming-ocean-floor1_3x4.avif" alt="Bull Shark">
+        <div class="gallery-container">
+            
+            <div class="card main-card">
+                <span class="category-tag">Ocean Fish</span>
+                <img src="assets/images/blue-marlin-closeup_3x2.avif" alt="Blue Marlin">
+                <div class="main-card-content">
+                    <h2><a href="oceanfishes.html" class="a">Blue Marlin</a></h2>
+                </div>
             </div>
-            <div class="card-text">
-                <h3>Bull Shark</h3>
-                <a href="#" class="learn-more"><span>≡</span> LEARN MORE</a>
-            </div>
-        </div>
 
-        <div class="card info-card">
-            <div class="image-box">
-                <img src="assets/images/clone.avif" alt="Clown Anemonefish">
+            <div class="card info-card">
+                <span class="category-tag">Shark</span>
+                <div class="image-box">
+                    <img src="assets/images/bull-shark-swimming-ocean-floor1_3x4.avif" alt="Bull Shark">
+                </div>
+                <div class="card-text">
+                    <h3>Bull Shark</h3>
+                    <a href="#" class="learn-more"><span>≡</span> LEARN MORE</a>
+                </div>
             </div>
-            <div class="card-text">
-                <h3>Clown Anemonefish</h3>
-                <a href="#" class="learn-more"><span>≡</span> LEARN MORE</a>
-            </div>
-        </div>
 
-        <div class="card info-card">
-            <div class="image-box">
-                <img src="assets/images/ElectricEel4.avif" alt="Electric Eel">
+            <div class="card info-card">
+                <span class="category-tag">Ocean Fish</span>
+                <div class="image-box">
+                    <img src="assets/images/clone.avif" alt="Clown Anemonefish">
+                </div>
+                <div class="card-text">
+                    <h3>Clown Anemonefish</h3>
+                    <a href="oceanfishes.html" class="learn-more"><span>≡</span> LEARN MORE</a>
+                </div>
             </div>
-            <div class="card-text">
-                <h3>Electric Eel</h3>
-                <a href="#" class="learn-more"><span>≡</span> LEARN MORE</a>
-            </div>
-        </div>
 
-        <div class="card info-card">
-            <div class="image-box">
-                <img src="assets/images/goblin-shark-jaw.avif" alt="Goblin Shark">
+            <div class="card info-card">
+                <span class="category-tag">Mammals</span>
+                <div class="image-box">
+                    <img src="assets/images/mamals cover.webp" alt="Electric Eel">
+                </div>
+                <div class="card-text">
+                    <h3>Polar Bear</h3>
+                    <a href="mammals.html" class="learn-more"><span>≡</span> LEARN MORE</a>
+                </div>
             </div>
-            <div class="card-text">
-                <h3>Goblin Shark</h3>
-                <a href="#" class="learn-more"><span>≡</span> LEARN MORE</a>
+
+            <div class="card info-card">
+                <span class="category-tag">Reptiles</span>
+                <div class="image-box">
+                    <img src="assets/images/goblin-shark-jaw.avif" alt="Goblin Shark">
+                </div>
+                <div class="card-text">
+                    <h3>Goblin Shark</h3>
+                    <a href="sharks.html" class="learn-more"><span>≡</span> LEARN MORE</a>
+                </div>
             </div>
+
         </div>
     </div>
-
 </div>
 
 

@@ -94,6 +94,7 @@ nav li:first-child{
 
 nav li.dropdown {
     position: relative;
+    
 }
 
 
@@ -106,6 +107,7 @@ nav li.dropdown {
     box-shadow: 0 8px 16px rgba(0,0,0,0.5);
     z-index: 100;
     flex-direction: column;
+    
 }
 
 
@@ -126,50 +128,16 @@ nav li.dropdown {
 
 nav li.dropdown:hover .dropdown-content {
     display: block;
+    
 }
 
 
-.search-box {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
 
-
-#search-toggle {
-  display: none;
-}
-
-
-.searchInput {
-  width: 0;
-  opacity: 0;
-  padding: 0;
-  border: 1px solid #ccc;
-  transition: 0.3s ease;
-}
-
-
-.icon {
-  cursor: pointer;
-  font-size: 18px;
-}
-
-
-#search-toggle:checked ~ .searchInput {
-  width: 180px;
-  opacity: 1;
-  padding: 6px 10px;
-}
-
-.icon i {
-  color: rgb(255, 255, 255);   
-}
 
 
 .slider {
     width: 100%;
-    height: 600px; /* Aap isay 100vh bhi kar sakte hain agar full screen chahiye */
+    height: 600px; 
     overflow: hidden;
     position: relative;
 }
@@ -185,7 +153,7 @@ nav li.dropdown:hover .dropdown-content {
     width: 20%;
     height: 100%;
     position: relative;
-    /* --- Ye lines text ko horizontal aur vertical center karengi --- */
+    
     display: flex;
     justify-content: center;
     align-items: center;
@@ -207,11 +175,11 @@ nav li.dropdown:hover .dropdown-content {
     text-align: center;
     color: white;
     width: 100%;
-    max-width: 900px; /* Bare monitor par text zyada na phailay */
+    max-width: 900px; 
 }
 
 .text {
-    font-size: clamp(2rem, 5vw, 4rem); /* Resolution ke hisab se text bara/chota hoga */
+    font-size: clamp(2rem, 5vw, 4rem); 
     font-weight: bold;
     margin-bottom: 10px;
     text-shadow: 2px 4px 10px rgba(0,0,0,0.6);
@@ -267,104 +235,6 @@ nav li.dropdown:hover .dropdown-content {
 
 
 
-
-
-
-.events {
-    padding: 50px 20px;
-    background-color: #111221; 
-    text-align: center;
-    
-}
-
-.events h2 {
-    font-size: 3em;
-    letter-spacing: 5px;
-    margin-bottom: 40px;
-    color: #ffffff; 
-    
-}
-
-.event-container {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap; 
-}
-
-.event-card {
-    background-color: #1a2b4c;
-    padding: 15px;
-    width: 300px;
-    border-radius: 10px;
-    box-shadow: 9px 8px 8px rgba(0, 179, 255, 0.6);
-    transition: transform 0.3s, box-shadow 0.3s;
-    text-align: left;
-   
-}
-
-.event-card img {
-    width: 100%;
-    height: 200px;
-    
-    object-fit: cover;
-}
-
-.event-card h3 {
-    margin: 10px 0 5px 0;
-    color: #ffffff; 
-    font-family: "Roboto", sans-serif;
-}
-
-.event-card p {
-    margin: 5px 0;
-    color: #ffffff;
-     padding-top: 9%;
-    font-size: 0.95em;
-     font-family: "Roboto", sans-serif;
-
-}
-
-
-
-.register-btn {
-    display: block;
-    width: 100%;
-    padding: 8px 0;
-    margin-top: 10px;
-    background-color: #00aaff; 
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: background-color 0.3s;
-     font-family: "Roboto", sans-serif;
-}
-
-.register-btn:hover {
-    background-color: #006994; 
-}
-
-
-@media screen and (max-width: 800px) {
-    .event-container {
-        flex-direction: column;
-        align-items: center;
-    }
-}
-
-
-.timecard{
-    
-   
-
-    background-color: #111221;
-    align-items: flex-end;
-    display: flex;
-    justify-content: flex-end;
-
-}
 
 
 
@@ -444,36 +314,86 @@ nav li.dropdown:hover .dropdown-content {
 
 }
 
-.marine-container{
-    position: absolute;
+/* Container and Wrapper */
+.marine-container {
+    position: relative;
     display: flex;
     width: 100%;
-    height: 900px;
-    background-color:  #111221;
+    min-height: 100vh;
+    background-color: #111221;
     justify-content: center;
     align-items: center;
+    padding: 60px 0;
 }
 
+.gallery-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+/* Category Filter Menu */
+.category-filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    text-decoration: none;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background: #0077be;
+    border-color: #0077be;
+    box-shadow: 0 0 15px rgba(0, 119, 190, 0.5);
+}
+
+/* Grid Layout */
 .gallery-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr); 
-    gap: 20px;
-    max-width: 1200px;
-    width: 100%;
+    gap: 25px;
 }
-
 
 .card {
     background: white;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    position: relative; 
+    border-radius: 8px;
 }
 
+/* Category Tags on Images */
+.category-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #0077be;
+    color: white;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    z-index: 10;
+    border-radius: 3px;
+    letter-spacing: 1px;
+}
 
+/* Main Large Card */
 .main-card {
     grid-column: span 2;
-    position: relative;
-    height: 400px;
+    height: 450px;
 }
 
 .main-card img {
@@ -484,18 +404,23 @@ nav li.dropdown:hover .dropdown-content {
 
 .main-card-content {
     position: absolute;
-    bottom: 20px;
-    left: 20px;
+    bottom: 25px;
+    left: 25px;
     color: white;
 }
 
 .main-card-content h2 {
-    font-size: 40px;
+    font-size: 42px;
     font-weight: 900;
-    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.8);
 }
 
+.a {
+    text-decoration: none;
+    color: white;
+}
 
+/* Small Cards */
 .info-card {
     display: flex;
     flex-direction: column;
@@ -503,7 +428,6 @@ nav li.dropdown:hover .dropdown-content {
 
 .info-card .image-box {
     height: 250px;
-    overflow: hidden;
 }
 
 .info-card .image-box img {
@@ -513,32 +437,30 @@ nav li.dropdown:hover .dropdown-content {
 }
 
 .card-text {
-    padding: 25px 20px;
+    padding: 20px;
 }
 
 .card-text h3 {
-    font-size: 20px;
-    margin-bottom: 20px;
+    font-size: 22px;
+    margin-bottom: 15px;
     color: #111;
-    font-weight: 700;
 }
 
 .learn-more {
     text-decoration: none;
-    color: #333;
+    color: #0077be;
     font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
     display: flex;
     align-items: center;
 }
 
 .learn-more span {
     margin-right: 8px;
-    font-size: 16px;
 }
 
-/* Mobile Responsive */
+
 @media (max-width: 900px) {
     .gallery-container {
         grid-template-columns: 1fr 1fr;
@@ -557,19 +479,6 @@ nav li.dropdown:hover .dropdown-content {
         height: 300px;
     }
 }
-
-.main-card-content #a{
-    text-decoration: none;
-    list-style:  none;
-}
-
-.a{
-
-     text-decoration: none;
-    list-style:  none;
-    color: white;
-}
-
 
 .box-container {
     display: flex;
@@ -623,4 +532,562 @@ nav li.dropdown:hover .dropdown-content {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+
+.contact-page {
+    width: 100%;
+    padding: 300px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #111221;
+}
+
+.container {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+
+.info-side {
+    flex: 1;
+    min-width: 350px;
+    background: #001f3f; 
+    color: white;
+    padding: 50px;
+}
+
+.sub-title {
+    color: #39CCCC;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+.info-side h1 {
+    font-size: 36px;
+    margin: 10px 0 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.info-item .icon {
+    font-size: 24px;
+    margin-right: 15px;
+    margin-top: 15px;
+}
+
+.info-item h4 {
+    margin-top: 20px;
+    color: #39CCCC;
+    margin-bottom: 5px;
+    font-size: 1rem;
+    
+}
+
+
+.info-item P {
+    
+    font-size: 1rem;
+}
+
+
+.form-side {
+    flex: 1;
+    min-width: 350px;
+    padding: 50px;
+}
+
+.form-side h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #001f3f;
+}
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+.input-box label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-box input, .input-box select, .input-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+.nexus-btn {
+    width: 100%;
+    padding: 15px;
+    background: #0074D9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nexus-btn:hover {
+    background: #39CCCC;
+}
+
+
+.social-links img {
+    margin: 0 10px;
+    vertical-align: middle;
+    transition: transform 0.3s;
+}
+
+.social-links img:hover {
+    transform: scale(1.2); 
+}
+
+@media (max-width: 768px) {
+    .contact-wrapper {
+        flex-direction: column;
+    }
+}
+
+.social-links .fb{
+
+   width: 20px;
+
+}
+
+.social-links .it{
+
+   width: 20px;
+
+
+}
+
+.social-links .yt{
+
+   width: 26px;
+   
+
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.booking-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #111221;
+}
+
+
+
+.form-side {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    max-width: 450px;
+    width: 100%;
+}
+
+.form-side h1 {
+    color: #0077be;
+    margin-bottom: 5px;
+}
+
+.form-side p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.input-box input, .input-box select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+
+.nexus-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0077be;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nexus-btn:hover {
+    background: #005a8d;
+}
+
+/* Feedback section  */
+.feedback-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #111221;
+    
+    
+}
+
+
+/*  Ocean Fishes Page */
+
+
+.fishes-page {
+    background-color: #0b0c16;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 50px 0;
+}
+
+.details-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.details-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.details-header h1 {
+    font-size: 50px;
+    color: #0077be;
+    margin-bottom: 10px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #0077be;
+    padding: 8px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    background: #0077be;
+}
+
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.fish-detail-card {
+    background: #15172b;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.fish-img img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.fish-info {
+    padding: 25px;
+}
+
+.group-label {
+    background: #0077be;
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.fish-info h2 {
+    margin: 10px 0 5px;
+    font-size: 26px;
+    color: #fff;
+}
+
+.scientific {
+    font-style: italic;
+    color: #888;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Stats Box */
+.stats-table {
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.stat {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 5px;
+}
+
+.stat:last-child {
+    border: none;
+    margin-bottom: 0;
+}
+
+.stat .label {
+    color: #0077be;
+    font-weight: bold;
+}
+
+/* Shark Page */
+
+
+.sharks-page {
+    background: #05050a; 
+    color: white;
+    min-height: 100vh;
+    padding: 40px 0;
+}
+
+.warning-tag {
+    color: #ff4d4d;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.sharks-page .details-header h1 {
+    color: #ff4d4d; 
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+
+.shark-card {
+    background: #11111d;
+    border: 1px solid rgba(255, 77, 77, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.shark-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff4d4d;
+    box-shadow: 0 10px 30px rgba(255, 77, 77, 0.2);
+}
+
+
+.sharks-page .stat .label {
+    color: #ff4d4d;
+}
+
+.sharks-page .back-link {
+    border-color: #ff4d4d;
+    color: white;
+    text-decoration: none;
+}
+
+.sharks-page .back-link:hover {
+    background: #ff4d4d;
+}
+
+.page-footer {
+    text-align: center;
+    margin-top: 50px;
+    color: #444;
+    font-size: 12px;
+}
+
+
+/*   Mammals Page   */
+
+
+.mammals-page {
+    background: linear-gradient(135deg, #0a192f 0%, #002233 100%);
+    color: white;
+    min-height: 100vh;
+    padding: 40px 0;
+}
+
+.info-tag {
+    color: #00d2ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.mammals-page .details-header h1 {
+    color: #00d2ff; 
+    font-size: 45px;
+}
+
+.mammal-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.mammal-card:hover {
+    transform: scale(1.02);
+    border-color: #00d2ff;
+    box-shadow: 0 15px 40px rgba(0, 210, 255, 0.15);
+}
+
+
+
+
+.mammals-page .stat .label {
+    color: #00d2ff;
+}
+
+.mammals-page .back-link {
+    border-color: #00d2ff;
+}
+
+.mammals-page .back-link:hover {
+    background: #00d2ff;
+    color: #001a33;
+}
+/* Reptiles */
+
+
+.reptiles-page {
+    background: linear-gradient(135deg, #0a192f 0%, #002233 100%);
+    color: white;
+    min-height: 100vh;
+    padding: 40px 0;
+}
+
+.reptiles-page .info-tag {
+    color: #00d2ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.reptiles-page .details-header h1 {
+    color: #00d2ff; 
+    font-size: 45px;
+}
+
+.reptile-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.reptile-card:hover {
+    transform: translateY(-8px);
+    border-color: #00d2ff;
+    box-shadow: 0 15px 35px rgba(0, 210, 255, 0.2);
+}
+
+/* Label Colors */
+.group-label {
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+
+.reptiles-page .stat .label {
+    color: #00d2ff;
+}
+
+.reptiles-page .back-link {
+    border-color: #00d2ff;
+    color: white;
+}
+
+.reptiles-page .back-link:hover {
+    background: #00d2ff;
+    color: #001a33;
 }

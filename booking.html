@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Aquarium</title>
+    <link rel="stylesheet" href="assets/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+<div class="navbar1">
+   
+    <nav>    
+   
+      
+        <ul>
+
+            <li><a href="index.html">Nexus Aquarium</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li class="dropdown">
+                <a href="marinelife.html" class="dropbtn">Marine Life</a>
+                <ul class="dropdown-content">
+                    <li><a href="oceanfishes.html">Ocean Fishes</a></li>
+                    <li><a href="mammals.html">Marine Mammals</a></li>
+                    <li><a href="reptiles.html">Reptiles</a></li>
+                    <li><a href="sharks.html">SHARKS</a></li>
+                </ul>
+            </li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+            
+
+
+
+
+        </ul>
+    </nav>
+
+
+    
+
+</div> 
+
+    <section class="booking-section">
+        
+
+        <div class="c-container">
+            <div class="form-side">
+                <h1>Book Your Visit</h1>
+                <p>Please fill out the form to reserve your tickets.</p>
+
+                <form id="bookingForm">
+                    <div class="input-box">
+                        <label>Full Name</label>
+                        <input type="text" id="bookingName" placeholder="Enter Your Name..." required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Visit Date</label>
+                        <input type="date" id="visitDate" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Number of Tickets</label>
+                        <input type="number" id="ticketCount" min="1" max="10" placeholder="0" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Ticket Type</label>
+                        <select>
+                            <option>Standard Adult</option>
+                            <option>Child (Under 12)</option>
+                            <option>VIP Experience</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="nexus-btn">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="assets/java.js"></script>
+</body>
+</html>
