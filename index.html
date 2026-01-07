@@ -10,19 +10,23 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css">
+   
 
 </head>
 <body>
+    <!--Navbar-->
    
-      <div class="navbar1">
-   
-    <nav>    
-   
-      
-        <ul>
+ <div class="navbar1">
+    <nav>
+        <div class="logo"><a href="index.html">Nexus Aquarium <i class="fa-sharp-duotone fa-regular fa-dolphin"></i></a></div>
+        
+        <input type="checkbox" id="click">
+        <label for="click" class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </label>
 
-            <li><a href="index.html">Nexus Aquarium</a></li>
+        <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li class="dropdown">
@@ -37,74 +41,136 @@
             <li><a href="booking.html">Booking</a></li>
             <li><a href="feedback.html">Feedback</a></li>
             <li><a href="contactus.html">Contact Us</a></li>
-            
-
-
-
-
         </ul>
     </nav>
-
-
+</div>
     
 
-</div> 
+<!--Banner-->
+
+<div class="banner-container">
+    <div class="slider">
+        <div class="slides-wrapper">
+            <div class="slide first" id="slide-1">
+                <img src="assets/images/GBR-Crowd-1920x1080.jpg" alt="Booking">
+                <div class="content">
+                    <h1>Book Your Adventure</h1>
+                    <p>Grab your tickets for the best underwater experience.</p>
+                    <a href="booking.html" class="btn">Get Tickets</a>
+                </div>
+                <a href="#slide-4" class="arrow prev">&#10094;</a>
+                <a href="#slide-2" class="arrow next">&#10095;</a>
+            </div>
+
+            <div class="slide" id="slide-2">
+                <img src="assets/images/girl-in-tunnel-3000x1000.jpg" alt="Events">
+                <div class="content">
+                    <h1>Children's Events</h1>
+                    <p>Join our weekly workshops and feeding sessions.</p>
+                    <a href="events.html" class="btn">View Events</a>
+                </div>
+                <a href="#slide-1" class="arrow prev">&#10094;</a>
+                <a href="#slide-3" class="arrow next">&#10095;</a>
+            </div>
+
+            <div class="slide" id="slide-3">
+                <img src="assets/images/slsa-night-creatures-1.webp" alt="Feedback">
+                <div class="content">
+                    <h1>Your Feedback</h1>
+                    <p>Help us improve your aquarium experience.</p>
+                    <a href="feedback.html" class="btn">Rate Us</a>
+                </div>
+                <a href="#slide-2" class="arrow prev">&#10094;</a>
+                <a href="#slide-4" class="arrow next">&#10095;</a>
+            </div>
+
+            <div class="slide" id="slide-4">
+                <img src="assets/images/Amelia-Photoshoot-076-1900x1080.jpg" alt="Contact">
+                <div class="content">
+                    <h1>Contact Us</h1>
+                    <p>Located in Phase 8, Karachi. Reach out anytime!</p>
+                    <a href="contactus.html" class="btn">Get In Touch</a>
+                </div>
+                <a href="#slide-3" class="arrow prev">&#10094;</a>
+                <a href="#slide-1" class="arrow next">&#10095;</a>
+            </div>
+        </div>
+
+        <div class="navigation-manual">
+            <a href="#slide-1" class="manual-btn"></a>
+            <a href="#slide-2" class="manual-btn"></a>
+            <a href="#slide-3" class="manual-btn"></a>
+            <a href="#slide-4" class="manual-btn"></a>
+        </div>
+    </div>
+</div>
 
 
+
+<!--Events For Kids-->
 
 <div class="events">
 
 
  
 
-    <h2>Events for Children</h2>
+    <h2><i class="fa-solid fa-child"></i>Events for Children</h2>
     <div class="event-container">
 
         
         
         <div class="event-card">
             <img src="assets/images/events/turtle_backdrop.jpg" alt="Marine Life Workshop">
+            
             <h3>Marine Life Workshop</h3>
-            <p><strong>Date:</strong> 5th Jan 2025</p>
-            <p><strong>Time:</strong> 10:00 AM – 12:00 PM</p>
-            <p>Children will learn about fishes, turtles, and other marine creatures.</p>
-            <button class="register-btn">Register Now</button>
-        </div>
-
-        <div class="event-card">
+            
+            <div class="event-context">    
+                                                                                                                                                                                    
+                        <div class="context"><span class="about"><i class="fa-solid fa-calendar"></i>Date:</span> <span>5th Jan 2025</span></div>                                     
+                        <div class="context"><span class="about"><i class="fa-regular fa-clock"></i>Time:</span> <span>10:00 AM – 12:00 PM</span></div>
+                        <div class="context"><span>Children will learn about fishes, turtles, and other marine creatures.</span></div>
+                       
+                    </div>
+                     <div class="div"> <button class="register-btn">Register Now</button></div>
+                  </div>
+                     <div class="event-card">
             <img src="assets/images/events/2023_Nature-Story-Time_024-copy.jpg" alt="Aquarium Story Time">
-            <h3>Aquarium Story Time</h3>
-            <p><strong>Date:</strong> 7th Jan 2025</p>
-            <p><strong>Time:</strong> 2:00 PM – 3:00 PM</p>
-            <p>Fun storytelling session about ocean animals.</p>
-            <button class="register-btn">Register Now</button>
+            <h3>Marine Life Workshop</h3>
+            <div class="event-context">                                                                                                                                                               
+                        <div class="context"><span class="about"><i class="fa-solid fa-calendar"></i>Date:</span> <span>7th Jan 2025</span></div>                                     
+                        <div class="context"><span class="about"><i class="fa-regular fa-clock"></i>Time:</span> <span>2:00 PM – 3:00 PM</span></div>
+                        <div class="context"><span>Fun storytelling session about ocean animals.</span></div>
+                       
+                    </div>
+                     <div class="div"> <button class="register-btn">Register Now</button></div>
+                     </div>
+<div class="event-card">
+            <img src="assets/images/events/46140-Aquascene.avif" alt="Interactive Fish Feeding">
+            <h3>Interactive Fish Feeding</h3>
+            <div class="event-context">                                                                                                                                                               
+                        <div class="context"><span class="about"><i class="fa-solid fa-calendar"></i>Date:</span> <span>10th Jan 2025</span></div>                                     
+                        <div class="context"><span class="about"><i class="fa-regular fa-clock"></i>Time:</span> <span>11:00 AM – 12:00 PM</span></div>
+                        <div class="context"><span>Children get to feed the fishes under supervision</span></div>
+                       
+                    </div>
+                     <div class="div"> <button class="register-btn">Register Now</button></div>
+
+           
         </div>
 
         
-        <div class="event-card">
-            <img src="assets/images/events/46140-Aquascene.avif" alt="Interactive Fish Feeding">
-            <h3>Interactive Fish Feeding</h3>
-            <p><strong>Date:</strong> 10th Jan 2025</p>
-            <p><strong>Time:</strong> 11:00 AM – 12:00 PM</p>
-            <p>Children get to feed the fishes under supervision.</p>
-            <button class="register-btn">Register Now</button>
-
-           
-
-
-
-        </div>
  <div class="event-card">
             <div class="info-box">
                 <h3><i class="fa-solid fa-circle-info"></i> Quick Info</h3>
                 <hr>
-                <p><strong><i class="fa-solid fa-clock"></i> Timings:</strong><br>10:00 AM - 11:00 PM</p>
+                
+                <p><strong><i class="fa-regular fa-clock"></i> Timings:</strong><br>10:00 AM - 11:00 PM</p>
                 <p><strong><i class="fa-solid fa-calendar-check"></i> Days:</strong><br>Open 7 Days a Week</p>
                 <p><strong><i class="fa-solid fa-location-dot"></i> Location:</strong><br>Phase 8, Karachi</p>
                 <p><strong><i class="fa-solid fa-globe"></i> Website:</strong><br>www.nexusaquarium.com</p>
                 <a href="booking.html" class="side-btn">Book Tickets Now</a>
             </div>
-
+ 
 
         </div>
         
@@ -142,8 +208,8 @@
 
 
 
-
-
+</div>
+</div>
 
 
 
@@ -178,35 +244,37 @@
 
 
   <h2>Meet Our Aquatic Animals</h2>
-  <h3>Marine Mammals</h3>
+  <h3><i class="fa-solid fa-dolphin"></i>Marine Mammals</h3>
 
   <div class="animal-card">
     <div class="animal-image">
       <img src="assets/images/delfini-copertina.jpg" alt="Dolphin">
     </div>
     <div class="animal-info">
-      <h4>Dolphins</h4>
-      <p>Known for their playful nature and high intelligence, dolphins are a favorite among visitors. These marine mammals are skilled hunters, using echolocation to communicate and locate food. Our Dolphin Discovery exhibit allows you to witness these beautiful creatures interact with their trainers in real-time.</p>
+      <h4>Bottlenose Dolphins</h4>
+      <p>Bottlenose dolphins are among the most well-studied and recognized marine mammals. They are primarily known for the following characteristics:
+
+Intelligence and Social Complexity: They possess large, complex brains and exhibit high levels of intelligence</p>
     </div>
   </div>
 
 
   <div class="animal-card">
   <div class="animal-image">
-    <img src="assets/images/GraySeal_MLE.webp" alt="GraySeal">
+    <img src="assets/images/GraySeal_MLE .webp" alt="GraySeal">
   </div>
   <div class="animal-info">
     <h4>GraySeal</h4>
     <p>
-      While this species gets its common name from its gray color, its scientific name, Halichoerus grypus, translating to “hooked-nosed pig of the sea”, comes from the distinct nose male gray seals are known to sport.
-    </p>
+      While this species gets its common name from its gray color, its scientific name, Halichoerus grypus, translating to “hooked-nosed pig of the sea”, comes from the distinct nose male gray seals are known to sport.    </p>
+
   </div>
 </div>
 
 
     <div class="animal-card">
   <div class="animal-image">
-    <img src="assets/images/LeopardSeal_MLE.webp" alt="LeopardSeal">
+    <img src="assets/images/leopardseal.webp" alt="LeopardSeal">
   </div>
   <div class="animal-info">
     <h4>LeopardSeal</h4>
@@ -220,6 +288,54 @@
   
 
 
+<div class="table-wrapper-div">
+    <div class="table-header">
+        <h2><i class="fa-solid fa-list-check"></i> Marine Mammals Specification</h2>
+        <p>Technical details of the mammals you see in the cards above</p>
+    </div>
+
+    <div class="table-container">
+        <table class="nexus-table">
+            <tr class="header-row">
+                <th>Animal Name</th>
+                <th>Scientific Name</th>
+                <th>Avg. Weight</th>
+                <th>Life Span</th>
+                <th>Key Feature</th>
+            </tr>
+            <tr>
+                <td><strong>Bottlenose Dolphin</strong></td>
+                <td>Tursiops</td>
+                <td>300 KG</td>
+                <td>40 Years</td>
+                <td>High Intelligence</td>
+            </tr>
+            <tr>
+                <td><strong>Gray Seal</strong></td>
+                <td>Halichoerus grypus</td>
+                <td>230 KG</td>
+                <td>30 Years</td>
+                <td>Hooked Nose</td>
+            </tr>
+            <tr>
+                <td><strong>Leopard Seal</strong></td>
+                <td>Hydrurga leptonyx</td>
+                <td>350 KG</td>
+                <td>15 Years</td>
+                <td>Extreme Flexibility</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+<div class="more-info-footer">
+    <h3 style="color: #ccc; font-weight: 300; margin-bottom: 20px;">
+        Explore more fascinating details about these species in our main gallery!
+    </h3>
+    <a href="marinelife.html" class="nexus-btn-main">View All Marine Life →</a>
+</div>
+
 
 
 
@@ -229,16 +345,63 @@
 
 
 
+<!--Footer-->
+
+<footer class="nexus-footer">
+    <div class="footer-container">
+        <div class="footer-col brand-info">
+            <h2>NexusAquarium</h2>
+            <p>"Explore The Wonders Of The Underwater World At Nexus Aquarium. Dive Into Six Immersive Activities That Bring Marine Life To Life."</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navbar-Links</h3>
+            <div class="underline"></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="marinelife.html">About</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Activities</h3>
+            <div class="underline"></div>
+            <ul>
+                <li><a href="#">Behind-The-Scenes Tour</a></li>
+                <li><a href="#">Interactive Touch Pool</a></li>
+                <li><a href="#">Diving Experience</a></li>
+                <li><a href="#">Animal Feeding Show</a></li>
+                <li><a href="#">Educational Workshops</a></li>
+                <li><a href="#">3D Virtual Reality Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <div class="underline"></div>
+            <p><i class="fa-solid fa-phone"></i> +92-300-1234567</p>
+            <p><i class="fa-solid fa-envelope"></i> NexusAquarium@Gmail.Com</p>
+            <p><i class="fa-solid fa-location-dot"></i> Phase 8, Karachi, Pakistan</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://github.com/haziqullah-dev"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>Web Content &copy; All Rights Reserved</p>
+    </div>
+</footer>
 
 
   
-
-  
-
-
-
-
-
 
 
 

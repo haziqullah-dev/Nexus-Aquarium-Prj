@@ -10,44 +10,101 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+<link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css">
+   
 
 </head>
 <body>
    
-      <div class="navbar1">
+       <!--Navbar-->
    
-    <nav>    
-   
-      
-        <ul>
+ <div class="navbar1">
+    <nav>
+        <div class="logo"><a href="index.html">Nexus Aquarium <i class="fa-sharp-duotone fa-regular fa-dolphin"></i></a></div>
+        
+        <input type="checkbox" id="click">
+        <label for="click" class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </label>
 
-         <li><a href="index.html">Nexus Aquarium</a></li>
+        <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li class="dropdown">
                 <a href="marinelife.html" class="dropbtn">Marine Life</a>
                 <ul class="dropdown-content">
-                    <li><a href="marinelife.html#fish">Ocean Fishes</a></li>
-                    <li><a href="marinelife.html#mammals">Marine Mammals</a></li>
-                    <li><a href="marinelife.html#reptiles">Reptiles</a></li>
-                    <li><a href="marinelife.html#corals">SHARKS</a></li>
+                    <li><a href="oceanfishes.html">Ocean Fishes</a></li>
+                    <li><a href="mammals.html">Marine Mammals</a></li>
+                    <li><a href="reptiles.html">Reptiles</a></li>
+                    <li><a href="sharks.html">SHARKS</a></li>
                 </ul>
             </li>
             <li><a href="booking.html">Booking</a></li>
             <li><a href="feedback.html">Feedback</a></li>
             <li><a href="contactus.html">Contact Us</a></li>
-
-
-
-
         </ul>
     </nav>
-
-
+</div>
     
+<!--Banner-->
 
-</div> 
+<div class="banner-container">
+    <div class="slider">
+        <div class="slides-wrapper">
+            <div class="slide first" id="slide-1">
+                <img src="assets/images/GBR-Crowd-1920x1080.jpg" alt="Booking">
+                <div class="content">
+                    <h1>Book Your Adventure</h1>
+                    <p>Grab your tickets for the best underwater experience.</p>
+                    <a href="booking.html" class="btn">Get Tickets</a>
+                </div>
+                <a href="#slide-4" class="arrow prev">&#10094;</a>
+                <a href="#slide-2" class="arrow next">&#10095;</a>
+            </div>
+
+            <div class="slide" id="slide-2">
+                <img src="assets/images/girl-in-tunnel-3000x1000.jpg" alt="Events">
+                <div class="content">
+                    <h1>Children's Events</h1>
+                    <p>Join our weekly workshops and feeding sessions.</p>
+                    <a href="events.html" class="btn">View Events</a>
+                </div>
+                <a href="#slide-1" class="arrow prev">&#10094;</a>
+                <a href="#slide-3" class="arrow next">&#10095;</a>
+            </div>
+
+            <div class="slide" id="slide-3">
+                <img src="assets/images/slsa-night-creatures-1.webp" alt="Feedback">
+                <div class="content">
+                    <h1>Your Feedback</h1>
+                    <p>Help us improve your aquarium experience.</p>
+                    <a href="feedback.html" class="btn">Rate Us</a>
+                </div>
+                <a href="#slide-2" class="arrow prev">&#10094;</a>
+                <a href="#slide-4" class="arrow next">&#10095;</a>
+            </div>
+
+            <div class="slide" id="slide-4">
+                <img src="assets/images/Amelia-Photoshoot-076-1900x1080.jpg" alt="Contact">
+                <div class="content">
+                    <h1>Contact Us</h1>
+                    <p>Located in Phase 8, Karachi. Reach out anytime!</p>
+                    <a href="contactus.html" class="btn">Get In Touch</a>
+                </div>
+                <a href="#slide-3" class="arrow prev">&#10094;</a>
+                <a href="#slide-1" class="arrow next">&#10095;</a>
+            </div>
+        </div>
+
+        <div class="navigation-manual">
+            <a href="#slide-1" class="manual-btn"></a>
+            <a href="#slide-2" class="manual-btn"></a>
+            <a href="#slide-3" class="manual-btn"></a>
+            <a href="#slide-4" class="manual-btn"></a>
+        </div>
+    </div>
+</div>
+
 
 
 <section class="contact-page">
@@ -129,7 +186,59 @@
 
 
 
+<!--Footer-->
+<footer class="nexus-footer">
+    <div class="footer-container">
+        <div class="footer-col brand-info">
+            <h2>NexusAquarium</h2>
+            <p>"Explore The Wonders Of The Underwater World At Nexus Aquarium. Dive Into Six Immersive Activities That Bring Marine Life To Life."</p>
+        </div>
 
+        <div class="footer-col">
+            <h3>Navbar-Links</h3>
+            <div class="underline"></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="marinelife.html">About</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Activities</h3>
+            <div class="underline"></div>
+            <ul>
+                <li><a href="#">Behind-The-Scenes Tour</a></li>
+                <li><a href="#">Interactive Touch Pool</a></li>
+                <li><a href="#">Diving Experience</a></li>
+                <li><a href="#">Animal Feeding Show</a></li>
+                <li><a href="#">Educational Workshops</a></li>
+                <li><a href="#">3D Virtual Reality Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <div class="underline"></div>
+            <p><i class="fa-solid fa-phone"></i> +92-300-1234567</p>
+            <p><i class="fa-solid fa-envelope"></i> NexusAquarium@Gmail.Com</p>
+            <p><i class="fa-solid fa-location-dot"></i> Phase 8, Karachi, Pakistan</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://github.com/haziqullah-dev"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>Web Content &copy; All Rights Reserved</p>
+    </div>
+</footer>
 
   <script src="assets/java.js">
         
