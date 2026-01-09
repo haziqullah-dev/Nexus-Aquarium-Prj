@@ -6,6 +6,12 @@
 
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
 
 
 html, body {
@@ -13,7 +19,10 @@ html, body {
     overflow-x: hidden; 
     margin: 0;
     padding: 0;
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px; 
 }
+
 
 
 /* Navbar */
@@ -69,8 +78,11 @@ nav ul li a:hover {
     color: #00d2ff;
 }
 
-/* Dropdown Logic */
-.dropdown { position: relative; }
+
+.dropdown { 
+position: relative; 
+}
+
 .dropdown-content {
     display: none;
     position: absolute;
@@ -80,17 +92,33 @@ nav ul li a:hover {
     min-width: 200px;
     box-shadow: 0 8px 16px rgba(0,0,0,0.5);
 }
-.dropdown:hover .dropdown-content { display: block; }
-.dropdown-content li a { display: block; padding: 12px; }
+.dropdown:hover .dropdown-content {
+    
+display: block; 
 
-/* Hamburger Button  */
+}
+
+.dropdown-content li a { 
+display: block; 
+padding: 12px; 
+
+}
+
+
+
+/* HamburgerRR */
 .menu-btn {
     color: white;
     font-size: 22px;
     cursor: pointer;
     display: none;
 }
-#click { display: none; }
+
+#click { 
+    
+display: none;
+
+}
 
 
 @media (max-width: 1050px) {
@@ -131,111 +159,16 @@ nav ul li a:hover {
 
 
 
-/* Banner*/
-
-.banner-container {
-    width: 100%;
-    height: 500px;
-    overflow: hidden;
-    position: relative;
-    margin-top: 60px;
-}
-
-.slider {
-    width: 100%;
-    height: 100%;
-    overflow-x: auto; 
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none; 
-}
-
-.slider::-webkit-scrollbar { display: none; }
-
-.slides-wrapper {
-    width: 400%;
-    height: 100%;
-    display: flex;
-}
-
-.slide {
-    width: 25%;
-    position: relative;
-    scroll-snap-align: start; 
-}
-
-.slide img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    filter: brightness(0.4);
-}
-
-/* Arrows Styling */
-.arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 2rem;
-    color: white;
-    text-decoration: none;
-    background: rgba(0,0,0,0.2);
-    padding: 10px 15px;
-    border-radius: 5px;
-    z-index: 5;
-}
-.prev { left: 20px; }
-.next { right: 20px; }
-.arrow:hover { background: #00d2ff; color: #111; }
-
-.content {
-    position: absolute;
-    top: 50%;
-    left: 8%;
-    transform: translateY(-50%);
-    color: white;
-    font-family: 'Roboto', sans-serif;
-}
-
-.content h1 { font-size: 45px; margin-bottom: 10px; }
-.content p { font-size: 18px; margin-bottom: 25px; }
-
-.btn {
-    padding: 12px 30px;
-    background: #00d2ff;
-    color: #111;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 50px;
-}
-
-.navigation-manual {
-    position: absolute;
-    width: 100%;
-    bottom: 20px;
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-}
-
-.manual-btn {
-    border: 2px solid #00d2ff;
-    width: 12px; 
-    height: 12px;
-    border-radius: 50%;
-    cursor: pointer;
-    transition: 0.3s;
-    text-decoration: none;
-}
-
-.manual-btn:hover { background: #00d2ff; }
 
 
-/* Events */
+
+/* Events  CARD */
+
 
 .events {
     background-color: #111221;
     padding: 60px 20px;
+    margin-top: 30px;
 }
 
 .events h2 {
@@ -353,40 +286,39 @@ nav ul li a:hover {
 }
 
 .info-box {
-    background: #0077be;
-    color: #fff;
-    height: 100%;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
+    padding: 15px; 
+    color: white;
 }
 
 .info-box h3 {
-    color: #fff;
-    padding: 0;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
+
 
 .info-box hr {
-    border: 0;
-    border-top: 1px solid rgba(255,255,255,0.2);
-    margin: 18px 0;
-}
-
-.info-box p {
-    color: #fff;
-    padding: 0;
+    border: 1px solid gray;
     margin-bottom: 10px;
 }
 
+
+.info-box p {
+    font-size: 14px;
+    margin-bottom: 8px; 
+}
+
+
 .side-btn {
-    margin-top: auto;
-    background: #fff;
+    display: block; 
+    background-color: white;
     color: #0077be;
     text-align: center;
-    padding: 12px;
-    border-radius: 5px;
+    padding: 10px;
     text-decoration: none;
     font-weight: bold;
+    border-radius: 5px;
+    margin-top: 10px;
 }
 
 @media (max-width: 600px) {
@@ -405,6 +337,7 @@ nav ul li a:hover {
     padding: 60px 20px;
     font-family: 'Roboto', sans-serif;
     width: 100%;
+   
 }
 
 .aquatic-animals h2 {
@@ -509,7 +442,8 @@ nav ul li a:hover {
 
 }
 
-/* Container and Wrapper */
+/*----------------------Marine LifePage--------------------------------*/
+
 .marine-container {
     position: relative;
     display: flex;
@@ -519,15 +453,15 @@ nav ul li a:hover {
     justify-content: center;
     align-items: center;
     padding: 60px 0;
+     margin-top: 50px;
 }
 
 .gallery-wrapper {
     width: 100%;
-    max-width: 1200px;
     padding: 0 20px;
 }
 
-/* Category Filter Menu */
+
 .category-filter {
     display: flex;
     justify-content: center;
@@ -548,18 +482,14 @@ nav ul li a:hover {
     border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.filter-btn:hover, .filter-btn.active {
+.filter-btn:hover{
     background: #0077be;
     border-color: #0077be;
     box-shadow: 0 0 15px rgba(0, 119, 190, 0.5);
 }
 
-/* Grid Layout */
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr); 
-    gap: 25px;
-}
+
+
 
 .card {
     background: white;
@@ -569,7 +499,7 @@ nav ul li a:hover {
     border-radius: 8px;
 }
 
-/* Category Tags on Images */
+
 .category-tag {
     position: absolute;
     top: 15px;
@@ -580,12 +510,11 @@ nav ul li a:hover {
     font-size: 11px;
     font-weight: bold;
     text-transform: uppercase;
-    z-index: 10;
     border-radius: 3px;
     letter-spacing: 1px;
 }
 
-/* Main Large Card */
+
 .main-card {
     grid-column: span 2;
     height: 450px;
@@ -615,7 +544,7 @@ nav ul li a:hover {
     color: white;
 }
 
-/* Small Cards */
+
 .info-card {
     display: flex;
     flex-direction: column;
@@ -658,7 +587,7 @@ nav ul li a:hover {
 
 @media (max-width: 900px) {
     .gallery-container {
-        grid-template-columns: 1fr 1fr;
+
     }
     .main-card {
         grid-column: span 2;
@@ -667,7 +596,7 @@ nav ul li a:hover {
 
 @media (max-width: 600px) {
     .gallery-container {
-        grid-template-columns: 1fr;
+        
     }
     .main-card {
         grid-column: span 1;
@@ -677,6 +606,8 @@ nav ul li a:hover {
 
 
 /* GALLERY PAGE */
+
+
 .gallery-section {
     width: 100%;
     padding: 100px 5% 50px;
@@ -722,7 +653,7 @@ nav ul li a:hover {
     transform: scale(1.1);
 }
 
-/* Overlay Text */
+
 .overlay {
     position: absolute;
     bottom: 0;
@@ -761,8 +692,7 @@ nav ul li a:hover {
     }
 }
 
-/* CONTACT PAGE */
-
+/* CONTACT PAGE------Feedback section-------------------------------  */
 
 
 .contact-page {
@@ -996,11 +926,11 @@ nav ul li a:hover {
     background: #005a8d;
 }
 
-/* Feedback section  */
+
 .feedback-section {
     position: relative;
     width: 100%;
-    min-height: 100vh;
+    height: 600px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1010,35 +940,21 @@ nav ul li a:hover {
     
 }
 
-/* ALL CARDs Body Color */
-.mammals-page{
-    background-color: #0b0c16;
-}
-
-.reptiles-page{
-    background-color: #0b0c16;
-
-
-}
-
-.sharks-page{
-background-color: #0b0c16;
-
-}
 
 
 
 
-
-/*  Ocean Fishes Page */
+/* ---------------------------------------- Ocean Fishes Page, Reptiles,Mammals----------------------------------*/
 
 
 .fishes-page {
-    background-color: #0b0c16;
+    background-color: #15172b;
     color: white;
     font-family: 'Segoe UI', sans-serif;
     padding: 50px 0;
 }
+
+
 
 .details-container {
     
@@ -1131,7 +1047,7 @@ background-color: #0b0c16;
     margin-bottom: 20px;
 }
 
-/* Stats Box */
+
 .stats-table {
     background: rgba(0,0,0,0.3);
     padding: 15px;
@@ -1171,14 +1087,7 @@ background-color: #0b0c16;
     padding: 40px 0;
 }
 
-.warning-tag {
-    color: #ff4d4d;
-    font-weight: bold;
-    letter-spacing: 2px;
-    font-size: 13px;
-    margin-bottom: 10px;
-    display: block;
-}
+
 
 .sharks-page .details-header h1 {
     color: #ff4d4d; 
@@ -1207,7 +1116,7 @@ background-color: #0b0c16;
 }
 
 .table-wrapper-div {
-    background-color: #111221;
+    background-color: #15172b;
     padding: 40px 20px;
     color: white;
 }
@@ -1227,7 +1136,7 @@ background-color: #0b0c16;
 
 .nexus-table {
     width: 100%;
-    border-collapse: collapse;
+    
     background: #1a2b4c;
     border: 1px solid #444;
 }
@@ -1243,20 +1152,27 @@ background-color: #0b0c16;
     background-color: #0077be;
 }
 
-.status-safe { color: #4CAF50; font-weight: bold; }
-.status-danger { color: #ff4d4d; font-weight: bold; }
-
-
-/* view more */
 
 
 
 .more-info-footer{
 
-text-align: center; margin-top: 30px;
+text-align: center; 
+margin-top: 30px;
 
 
 }
+
+.more-info-footer h3{
+
+    color: #ccc;
+    font-weight: 300;
+    margin-bottom: 20px;
+
+}
+
+
+
 
 .nexus-btn-main {
     display: inline-block;
@@ -1299,7 +1215,7 @@ text-align: center; margin-top: 30px;
     position: relative;
     margin: 0 auto; 
     width: 70%;
-    background: transparent !important; 
+    background: transparent; 
    
 }
 
